@@ -1,6 +1,13 @@
 ---
 title: "Home"
 date: 2018-02-10T18:56:13-05:00
+# Anciennes pages du thème encore servies par l'hébergeur : redirigées vers l'accueil
+aliases:
+- /admin/
+- /blog/
+- /blog/force-ssl/
+- /publications/
+- /publications/alldaydevops/
 sitemap:
   priority : 1.0
 
