@@ -1,9 +1,10 @@
 [
   {
     "role": "Data/IA Engineer (Alternance)",
-    "company": "TotalEnergies, Paris",
+    "company": "[TotalEnergies](https://totalenergies.com/fr), Paris",
     "summary": "",
-    "range": "Septembre 2026 – Août 2027"
+    "range": "Septembre 2026 – Présent",
+    "logo": "/img/logos/totalenergies.png"
   },
   {
     "role": "Stage (Software/Data Engineer)",

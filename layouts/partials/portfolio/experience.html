@@ -2,7 +2,7 @@
   <style>
     .experience-company-row{display:flex;align-items:center;gap:.85rem;margin-bottom:1rem}
     .experience-logo-wrap{flex-shrink:0;display:flex;align-items:center;justify-content:center}
-    .experience-logo-img{width:64px;height:64px;object-fit:contain;margin:0}
+    .experience-logo-img{width:104px;height:56px;object-fit:contain;margin:0}
     .experience-company-text{flex:1;min-width:0;line-height:1.35}
     .experience-company-text p{margin-bottom:0}
     @media (max-width:767.98px){.experience-company-row{align-items:flex-start}}
@@ -16,7 +16,7 @@
             <div class="experience-company-row">
               {{ with .logo }}
               <div class="experience-logo-wrap">
-                <img class="experience-logo-img" src="{{ . }}" alt="" width="64" height="64" loading="lazy" decoding="async">
+                <img class="experience-logo-img" src="{{ . }}" alt="" width="104" height="56" loading="lazy" decoding="async">
               </div>
               {{ end }}
               <div class="subheading mb-0 experience-company-text">{{ .company | markdownify }}</div>
