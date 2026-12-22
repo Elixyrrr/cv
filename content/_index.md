@@ -9,9 +9,8 @@ outputs:
 - rss
 - json
 ---
-Étudiant en M2 Informatique, je travaille à la croisée de l'ingénierie des données et de la data science, avec une appétence particulière pour les LLM (fine-tuning, architectures Transformer), les pipelines temps réel (Spark, Kafka) et le MLOps.
+Data/IA Engineer en alternance chez TotalEnergies, je travaille à la croisée de l'ingénierie des données et de la data science, avec une appétence particulière pour les LLM (RAG, agents, architectures Transformer), les pipelines temps réel (Spark, Kafka) et le MLOps.
 
-Mon objectif : contribuer à des projets data à impact, de l'ingestion jusqu'au déploiement en production. 
-Je suis actuellement en recherche d'une alternance d'un an en Data Engineering ou MLOps pour consolider et approfondir ces compétences sur ces deux métiers qui me passionnent.
+Diplômé du Master Informatique de l'Université Paris Cité, je poursuis ma formation à l'Efrei avec le [Mastère Spécialisé Data and Generative AI Engineering](https://www.efrei.fr/formation/formation-data-ia-generative/).
 
-
+Mon objectif : contribuer à des projets data à impact, de l'ingestion jusqu'au déploiement en production.

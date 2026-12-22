@@ -2,7 +2,7 @@
   "title": "Arg-Solver : Résolution d'extensions d'argumentation",
   "date": "2025-01-15",
   "range": "Septembre 2024 – Janvier 2025",
-  "image": "/img/skills/arg.png",
+  "image": "/img/skills/arg.webp",
   "description": "Implémentation d’un solveur Python pour les Abstract Argumentation Frameworks : calcul et décision d’extensions complètes et stables, ainsi que vérification de crédulité et scepticisme.",
   "tags": [
     "Argumentation Theory",

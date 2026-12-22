@@ -2,7 +2,7 @@
   "title": "Bayesian Database – Application Big Data",
   "date": "2025-05-15",
   "range": "Janvier – Avril 2025",
-  "image": "/img/skills/bigdata.png",
+  "image": "/img/skills/bigdata.webp",
   "description": "Conception et prototypage d'un logiciel Big Data (« Bayesian Database ») pour collecter, distribuer et analyser de grands volumes de données hétérogènes via Hadoop et Machine Learning.\n",
   "tags": ["Big Data", "Hadoop", "Machine Learning", "Bayesian Network", "Spark", "Hive"],
   "featured": false
@@ -24,7 +24,7 @@ L'objectif étant développer un prototype de « Bayesian Database » capable de
 2. **Moteur bayésien** – Modélisation et inférence de réseaux bayésiens avec NetworkX  
 3. **Méthodes de régression** – Implémentation de Lasso et Ridge pour extraire la structure des relations statistiques  
 4. **Indépendance conditionnelle** – Exécution de procédures SQL pour tester les dépendances entre variables  
-5. **Visualisation interactive** – Interface NetworkX intégrée au frontend React pour afficher et manipuler graphiquement les relations ![](/img/skills/graphb.png#floatrightb)
+5. **Visualisation interactive** – Interface NetworkX intégrée au frontend React pour afficher et manipuler graphiquement les relations ![](/img/skills/graphb.webp#floatrightb)
 
 ## Points forts
 

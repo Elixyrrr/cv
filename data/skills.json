@@ -2,39 +2,163 @@
   {
     "grouping": "Langages de programmation",
     "skills": [
-      { "name": "C", "class": "devicon-c-plain" },
-      { "name": "C++", "class": "devicon-cplusplus-plain" },
-      { "name": "Python", "class": "devicon-python-plain" },
-      { "name": "Java", "class": "devicon-java-plain" },
-      { "name": "HTML / CSS", "class": "devicon-html5-plain" },
-      { "name": "SQL", "class": "devicon-mysql-plain" }
+      {
+        "name": "Python",
+        "class": "devicon-python-plain"
+      },
+      {
+        "name": "SQL",
+        "icon": "database"
+      },
+      {
+        "name": "Java",
+        "class": "devicon-java-plain"
+      },
+      {
+        "name": "C",
+        "class": "devicon-c-plain"
+      },
+      {
+        "name": "C++",
+        "class": "devicon-cplusplus-plain"
+      },
+      {
+        "name": "JavaScript",
+        "class": "devicon-javascript-plain"
+      },
+      {
+        "name": "HTML / CSS",
+        "class": "devicon-html5-plain"
+      }
     ]
   },
-
   {
-    "grouping": "Data Engineering & BI",
+    "grouping": "Data Engineering",
     "skills": [
-      { "name": "Apache Spark", "class": "devicon-apache-plain" },
-      { "name": "Power BI", "icon": "code" },
-      { "name": "RESTful APIs", "class": "devicon-nodejs-plain-wordmark" }
+      {
+        "name": "Apache Spark",
+        "class": "devicon-apachespark-original"
+      },
+      {
+        "name": "Apache Kafka",
+        "class": "devicon-apachekafka-original"
+      },
+      {
+        "name": "Apache Airflow",
+        "class": "devicon-apacheairflow-plain"
+      },
+      {
+        "name": "Databricks",
+        "icon": "database"
+      },
+      {
+        "name": "dbt",
+        "icon": "code"
+      },
+      {
+        "name": "BigQuery",
+        "class": "devicon-googlecloud-plain"
+      },
+      {
+        "name": "Hadoop",
+        "class": "devicon-hadoop-plain"
+      }
     ]
   },
-
+  {
+    "grouping": "Machine Learning & LLM",
+    "skills": [
+      {
+        "name": "PyTorch",
+        "class": "devicon-pytorch-original"
+      },
+      {
+        "name": "Scikit-learn",
+        "class": "devicon-scikitlearn-plain"
+      },
+      {
+        "name": "Pandas",
+        "class": "devicon-pandas-plain"
+      },
+      {
+        "name": "Hugging Face Transformers",
+        "icon": "code"
+      },
+      {
+        "name": "LangChain / RAG",
+        "icon": "code"
+      },
+      {
+        "name": "Ollama",
+        "icon": "terminal"
+      }
+    ]
+  },
   {
     "grouping": "Bases de données",
     "skills": [
-      { "name": "Microsoft SQL Server", "class": "devicon-microsoftsqlserver-plain" },
-      { "name": "MongoDB", "class": "devicon-mongodb-plain" }
+      {
+        "name": "PostgreSQL",
+        "class": "devicon-postgresql-plain"
+      },
+      {
+        "name": "MySQL",
+        "class": "devicon-mysql-original"
+      },
+      {
+        "name": "Microsoft SQL Server",
+        "class": "devicon-microsoftsqlserver-plain"
+      },
+      {
+        "name": "MongoDB",
+        "class": "devicon-mongodb-plain"
+      }
     ]
   },
-
   {
-    "grouping": "Outils & IDE",
+    "grouping": "DevOps & Cloud",
     "skills": [
-      { "name": "Visual Studio", "class": "devicon-visualstudio-plain" },
-      { "name": "VS Code", "class": "devicon-vscode-plain" },
-      { "name": "Eclipse", "class": "devicon-eclipse-plain" },
-      { "name": "Postman", "class": "devicon-postman-plain" }
+      {
+        "name": "Docker",
+        "class": "devicon-docker-plain"
+      },
+      {
+        "name": "GitHub Actions",
+        "class": "devicon-githubactions-plain"
+      },
+      {
+        "name": "Git",
+        "class": "devicon-git-plain"
+      },
+      {
+        "name": "Azure",
+        "class": "devicon-azure-plain"
+      }
+    ]
+  },
+  {
+    "grouping": "Visualisation & outils",
+    "skills": [
+      {
+        "name": "Apache Superset",
+        "icon": "code"
+      },
+      {
+        "name": "Streamlit",
+        "class": "devicon-streamlit-plain"
+      },
+      {
+        "name": "Power BI",
+        "icon": "code"
+      },
+      {
+        "name": "Postman",
+        "class": "devicon-postman-plain"
+      },
+      {
+        "name": "VS Code",
+        "class": "devicon-vscode-plain"
+      }
     ]
   }
 ]

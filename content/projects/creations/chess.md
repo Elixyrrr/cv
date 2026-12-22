@@ -24,7 +24,7 @@ Pour ce faire on a utilisé:
 - **Architecture MVC** pour la structuration du code
 - **IA avec 2 niveaux de difficultés** développée en bonus pour jouer contre l'ordinateur
 
-![](/img/skills/echecs.png#floatrighte)
+![](/img/skills/echecs.webp#floatrighte)
 
 ## Fonctionnalités principales
 
@@ -44,11 +44,11 @@ Pour ce faire on a utilisé:
 - **Architecture REST** : API bien structurée suivant les standards REST
 - **Temps réel** : Communication fluide grâce à Socket.IO  
 - **Persistance** : Sauvegarde complète permettant de reprendre les parties à tout moment
-- **Expérience utilisateur** : Interface intuitive grace à la bibliothèque chess.js
+- **Expérience utilisateur** : Interface intuitive grâce à la bibliothèque chess.js
 
 ## Points faibles
 - **Hébergement** : Le site prend un peu de temps à se lancer sur Render (serveur gratuit)
-- **IA limitée** : L'intelligence artificielle peut être amélioré 
+- **IA limitée** : L'intelligence artificielle peut être améliorée
 - **Interface** : Frontend à améliorer grandement
 
 ## Démonstration

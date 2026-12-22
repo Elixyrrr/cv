@@ -2,7 +2,7 @@
   "title": "Évaluation de la qualité d’un graphe de connaissance avec un pipeline RAG",
   "date": "2025-05-31",
   "range": "Janvier – Mai 2025",
-  "image": "/img/skills/rag.png",
+  "image": "/img/skills/rag.webp",
   "description": "Mise en place d’un pipeline Retrieval-Augmented Generation (RAG) pour fact-checker automatiquement un graphe de connaissance à l’aide de grands modèles de langue (LLMs).",
   "tags": [
     "LLM",
@@ -28,7 +28,7 @@ En parallèle : conception de prompts et développement d’agents LLM avec Lang
 ## Stack technique
 Pour ce faire on a utilisé:
 
-- **LangChain & LangGraph** pour l’orchestration du pipeline et la recherche a similarité vectorielle
+- **LangChain & LangGraph** pour l’orchestration du pipeline et la recherche par similarité vectorielle
 - **FAISS** + `all-mpnet-base-v2` pour l’indexation vectorielle des triplets  
 - **MongoDB** pour la gestion initiale des données  
 - **Ollama** (Mistral, Llama3) pour l’inférence LLM en local  
@@ -36,7 +36,7 @@ Pour ce faire on a utilisé:
 - **RoBERTa NLI** pour le scoring d’inférence logique  
 
 
-![](/img/skills/pipeline.png#floatright)
+![](/img/skills/pipeline.webp#floatright)
 
 ## Pipeline RAG
 
@@ -51,16 +51,16 @@ Pour ce faire on a utilisé:
 ## Points Forts
 
 - **Pertinence** : Décision d'utiliser ou non le contexte suivant le score d'inférence NLI  
-- **Hallucinations** : Réduction de l'hallucination grace au contexte envoyé  
+- **Hallucinations** : Réduction de l'hallucination grâce au contexte envoyé  
 - **Stabilité** : Un gain de performance sur des milliers de triplets testés (dataset à 5000 triplets)
 
 ## Point Faible
-- **Complexité** : Executer ce projet à un coût considérable suivant le nombre de documents qu'on cherche à utiliser comme contexte.
+- **Complexité** : Exécuter ce projet a un coût considérable suivant le nombre de documents qu'on cherche à utiliser comme contexte.
 
 
 ## Retour d’expérience no-code
 
 Lors de l’événement **[IA Innovation](https://www.ai4europe.eu/)**, j'ai pu accéder à leur tool **[AI-builder](https://aiexp.ai4europe.eu/)** pour créer différents pipelines de RAG et évaluer leur efficacité sans aucune ligne de code à l'aide de **[Graphene](https://projects.eclipse.org/projects/technology.graphene)**
-![](/img/skills/rag_nocode.png#floatbottom)
+![](/img/skills/rag_nocode.webp#floatbottom)
 
 Auteur: Ilyes Khedhiri
